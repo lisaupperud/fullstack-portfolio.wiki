@@ -8,4 +8,4 @@ The goal of this project was to redesign the architecture by moving the hard-cod
 
 To understand the process and decisions behind the final product, please take a look at the index to the right.
 
-Enjoy, and thank you!
+**Enjoy, and thank you!**
