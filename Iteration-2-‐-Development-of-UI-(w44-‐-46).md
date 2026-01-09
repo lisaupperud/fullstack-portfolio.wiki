@@ -1,5 +1,12 @@
 ## 27/10 - 30/11
 
+### Admin Login with Spring Security
+During this iteration, an admin feature was planned to enable managment of project data through the existing backend endpoints. This would have added an additional technical layer to an otherwise simple application, as well as introduced a security aspect involving authentication and controlled access.
+
+Initial preparations were made by adding the Spring Security dependecy and configuring a separate relational database for user data using PostgreSQL. A relational database was chosen for this purpose, as it is better suited for structured user data than the document-based MongoDB database used for project content. 
+
+Due to limited time and the fact that this work ran parallel with an intensive course, the scope of the iteration had to be carefully prioritized and the implementation had to be paused. After consultation with the supervisor and a discussion around the core goals of the project, the admin functionality was assessed as a _nice-to-have_ rather than a requirement for the MVP. The feature was therefore postponed in favor of focusing on delivering a stable, well-structured MVP, aligned with the project's primary purpose.
+
 ### API Configuration and DRY principle
 The CORS configuration was refactored to restrict API access to the frontend application only. During early development, the API was configured to allow all origins and methods to quickly verify that data fetching worked as expected. As development progressed, this configuration was tightened to improve structure and security.
 
