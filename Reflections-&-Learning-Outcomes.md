@@ -1,1 +1,5 @@
---
+*** Hosta via Render - inte optimalt, bör komma fram till en annan lösning --> insikt: hur kostsamt det kan bli att producera kod och publicera produkter, samt att leta alternativa lösningar och inte bara förlita sig på en.
+
+*** Att inkludera någon typ av säkerhet kändes viktigt, dels för att kunna visa på kunskap inom området men även för att förhöja den tekniska svårigheten av projektet. Efter konsultation med handledaren, där jag fick höra att fokus för bedömning inte ligger på teknisk svårighet, så kunde jag med trygghet lägga in detta i en *nice to have* för framtida utvecklingen av produkten. Ibland är det bättre att fokusera på att bygga ett enkelt projekt riktigt bra, för att det lägger även en bra grund för framtida utvecklingsmöjligheter.
+
+*** Some copy Changes were made towards the end of the last iteration, based on feedback from handledare and personer inom området. Each Project had quite some copy, so removing much of it and shortening the Project descriptions, and using the tags to showcase the Technologies used.
